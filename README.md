@@ -1,7 +1,7 @@
 # CISCO Packet Tracer
 
 ## Goal
-The goal of these mini projects is to learn networking topologies and modern computer networks.<br>
+The goal of these mini projects is to understand networking topologies and modern computer networks.<br>
 Motivated to simulate real life configuration, troubleshoot networks, and learn different devices, networks, policies, protocols, firewalls using CLI.
 
 ## Tools
